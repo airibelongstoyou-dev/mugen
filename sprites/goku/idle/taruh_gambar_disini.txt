@@ -1,0 +1,1 @@
+Taruh urutan frame gambar 64x64 piksel (00.png, 01.png, dst.) di folder ini.
